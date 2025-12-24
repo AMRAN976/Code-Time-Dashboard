@@ -1,0 +1,99 @@
+
+    /* إضافة تنسيقات CSS لتحسين مظهر النافذة */
+    .modal-header {
+        background-color: #007bff;
+        /* لون الخلفية للعنوان */
+        color: white;
+        /* لون النص للعنوان */
+    }
+
+    .modal-body {
+        padding: 20px;
+        /* إضافة مساحة حول محتوى النافذة */
+        background-color: #f8f9fa;
+        /* لون خلفية فاتح للنافذة */
+        border-radius: 5px;
+        /* إضافة زوايا مستديرة */
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+        /* إضافة مساحة بين العناصر */
+    }
+
+    .form-control {
+        border-radius: 0.25rem;
+        /* إضافة زوايا مستديرة للعناصر */
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        /* إضافة ظل خفيف للعناصر */
+    }
+
+    .btn-success {
+        background-color: #28a745;
+        /* لون الخلفية للزر */
+        border-color: #28a745;
+        /* لون الحدود للزر */
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        /* لون الخلفية للزر */
+        border-color: #007bff;
+        /* لون الحدود للزر */
+    }
+
+    .btn {
+        font-size: 1rem;
+        /* تكبير حجم الخط */
+        padding: 0.5rem 1rem;
+        /* إضافة مساحة داخل الزر */
+        border-radius: 0.25rem;
+        /* إضافة زوايا مستديرة للزر */
+    }
+
+
+
+   
+    .modal-header {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .modal-body {
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 5px;
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-control {
+        border-radius: 0.25rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-success {
+        background-color: #28a745;
+        border-color: #28a745;
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+    }
+
+    .btn {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+        border-radius: 0.25rem;
+    }
+
+    .question-block {
+        border: 1px solid #ccc;
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+        background-color: #fff;
+    }

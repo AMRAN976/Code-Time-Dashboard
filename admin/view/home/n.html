@@ -1,0 +1,688 @@
+<html lang="ar" dir="rtl"><head>
+    <title>code time</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <!--     Fonts and icons     -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/Material+Icons.css">
+    <link rel="stylesheet" href="../../assets/css/font-awesome.min.css">
+    <!-- Material Kit CSS -->
+    <link href="../../assets/css/material-dashboard.css?v=2.1.0" rel="stylesheet">
+    <link href="../../assets/css/black-dashboard.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/all.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900|Roboto+Slab:400,700">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/home.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/tailwindcss-colors.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/caht.css">
+    <link rel="stylesheet" href="../../assets/css/modal.css">
+    <style>
+      .modal-content {
+        direction: rtl;
+      }
+    </style>
+  </head>
+  
+  <body class="dark-edition" style="
+      background: #ffffff;
+  ">
+  
+    <div class="wrapper ">
+      <div class="side" style="
+      /* padding: 20px; */
+      /* transition: width 0.3s; */
+      display: flex;
+      height: 100vh;
+      /* margin-top: 322px; */
+  ">
+        <div class="sidebar" data-color="purple" data-background-color="black" data-image="./assets/img/sidebar-2.jpg" style="
+      width: 250px;
+      background-color: #23ab7e;
+      color: #fff;
+      padding: 20px;
+      transition: width 0.3s;
+  ">
+          <div class="logo">
+            <a href="" class="simple-text logo-normal">كود تايم</a>
+          </div>
+          <div class="sidebar-wrapper ps-container ps-theme-default" data-ps-id="3a8db1f4-24d8-4dbf-85c9-4f5215c1b29a">
+            <ul class="nav">
+              <li class="nav-item active">
+                <a class="nav-link" href="../../view/home/home.php">
+                  <i class="icon fa-solid fa-house"></i>
+                  <p>الرئيسية</p>
+                </a>
+              </li>
+  
+              <li class="nav-item">
+                <a class="nav-link" href="../../view/data_view/language_page.php">
+                  <i class="fa-solid fa-database"></i>
+                  <p>البيانات</p>
+                </a>
+  
+              </li>
+  
+              <li class="nav-item ">
+                <a class="nav-link" href="../../view/caht/group_view.php">
+                  <i class="fa-solid fa-comments"></i>
+                  <p>الدردشة</p>
+                </a>
+              </li>
+              <li class="nav-item ">
+                <a class="nav-link" href="../../view/mangaement/manage_user.php">
+                  <i class="fa-solid fa-users"></i>
+                  <p>إدارة المستخدمين</p>
+                </a>
+              </li>
+                          <li class="nav-item " style="padding-top: 250px;">
+                <a class="nav-link" href="../../data_controller/account/Logout.php">
+                  <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                  <p>الخروج</p>
+                </a>
+              </li>
+  
+            </ul>
+          </div>
+        </div>
+        <div class="main-panel">
+  <div class="content" style="
+      /* margin-right: 0; */
+  ">
+         
+        <div class="container-fluid py-1 px-3">
+        <nav aria-label="breadcrumb" style="
+      /* display: none; */
+      background: #2fb085;
+      margin-top: -3px;
+      margin-right: -3px;
+  ">
+      <div class="row" style="
+      display: np;
+  ">
+          <div class="col-xl-6" style="
+  ">
+              <ol class="breadcrumb bg-transparent mb-0 pb-0 pt-1 px-0 me-sm-6 me-5" style="background-color: #2b3449; margin-left: -29px; margin-right: -22px; color: white;">
+                  <li class="breadcrumb-item text-sm"><a class="opacity-5 text-dark" href="javascript:;">Pages</a></li>
+                  <li class="breadcrumb-item text-sm text-dark active" aria-current="page">
+                      Home                </li>
+              </ol>
+          </div>
+          <div class="col-xl-6" style="text-align: left;/* display: none; */">
+              <p style=" color: #2196F3;">
+                  qq                <i class="fa-solid fa-user" style="font-size: 20px; padding-top: 13px;"></i>
+              </p>
+          </div>
+      </div>
+  </nav><!-- End Navbar -->
+  
+  
+  <div class="container-fluid">
+    <div class="panel-body">
+      <div class="container-fluid py-4">
+        <div class="row">
+          <div class="col-xl-4 col-sm-6 mb-xl-0 mb-4">
+            <div class="card">
+              <div class="card-header p-3 pt-2">
+                <div class="icon icon-lg icon-shape bg-gradient-primary shadow-primary text-center border-radius-xl mt-n4 position-absolute">
+                  <i class="fa fa-users"></i> <!-- أيقونة تمثل البرمجة بشكل عام -->
+                </div>
+                <div class="text-end pt-1 mt-2 ml-2">
+                  <p class="text-sm mb-0 text-capitalize">عدد المستخدمين</p>
+                  <h4 class="mb-0" style="">8</h4>
+                </div>
+              </div>
+              <hr class="dark horizontal my-0">
+              <div class="card-footer p-3">
+                <p class="mb-0">عدد المستخدمين للتطبيق</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-sm-6 mb-xl-0 mb-4">
+            <div class="card">
+              <div class="card-header p-3 pt-2">
+                <div class="icon icon-lg icon-shape bg-gradient-success shadow-success text-center border-radius-xl mt-n4 position-absolute">
+                  <i class="fa fa-code"></i>
+                </div>
+                <div class="text-end pt-1 mt-2 ml-2">
+                  <p class="text-sm mb-0 text-capitalize">عدد اللغات</p>
+                  <h4 class="mb-0">5</h4>
+                </div>
+              </div>
+              <hr class="dark horizontal my-0">
+              <div class="card-footer p-3">
+                <p class="mb-0">اللغات المتوفرة حاليا</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-sm-6">
+            <div class="card">
+              <div class="card-header p-3 pt-2">
+                <div class="icon icon-lg icon-shape bg-gradient-info shadow-info text-center border-radius-xl mt-n4 position-absolute">
+                  <i class="fa fa-calendar-alt"></i>
+                </div>
+                <div class="text-end pt-1 mt-2 ml-2">
+                  <p class="text-sm mb-0 text-capitalize">أيام العمل</p>
+                  <h4 class="mb-0">232</h4>
+                </div>
+              </div>
+              <hr class="dark horizontal my-0">
+              <div class="card-footer p-3">
+                <p class="mb-0">أيام العمل للتطبيق</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-4" style="direction: rtl; text-align: right;">
+          <div class="col-lg-6 col-md-6 mt-4 mb-4">
+            <div class="card z-index-2 ">
+              <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2 bg-transparent">
+                <div class="bg-gradient-primary shadow-primary border-radius-lg py-3 pe-1">
+                  <div class="chart">
+                    <canvas id="chart-bars" class="chart-canvas" height="340" width="900" style="display: block; box-sizing: border-box; height: 170px; width: 450px;"></canvas>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body">
+                <h6 class="mb-0 ">اللغات الأكثر شعبية</h6>
+                <p class="text-sm ">اللغات المختارة من قبل المستخدمين</p>
+                <hr class="dark horizontal">
+                
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 mt-4 mb-4">
+            <div class="card z-index-2  ">
+              <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2 bg-transparent">
+                <div class="bg-gradient-success shadow-success border-radius-lg py-3 pe-1">
+                  <div class="chart">
+                    <canvas id="chart-line" class="chart-canvas" height="340" width="900" style="display: block; box-sizing: border-box; height: 170px; width: 450px;"></canvas>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body">
+                <h6 class="mb-0 "> معدل الزيارات </h6>
+                <p class="text-sm ">معدل الزيارات الشهرية للتطبيق. </p>
+                <hr class="dark horizontal">
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  
+  <script src="../../assets/js/core/popper.min.js"></script>
+    <script src="../../assets/js/core/bootstrap.min.js"></script>
+    <script src="../../assets/js/plugins/perfect-scrollbar.min.js"></script>
+    <script src="../../assets/js/plugins/smooth-scrollbar.min.js"></script>
+    <script src="../../assets/js/plugins/chartjs.min.js"></script>
+    
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  
+  
+    <script>
+       const labels = ["\u0628\u0627\u064a\u062b\u0648\u0646","\u0633\u064a \u0628\u0644\u0633 \u0628\u0644\u0633"];
+          const data = ["3","2"];
+      var ctx = document.getElementById("chart-bars").getContext("2d");
+  
+      new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: labels,
+          datasets: [{
+            label: "Sales",
+            tension: 0.4,
+            borderWidth: 0,
+            borderRadius: 4,
+            borderSkipped: false,
+            backgroundColor: "rgba(255, 255, 255, .8)",
+            data: data,
+            maxBarThickness: 6
+          }, ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false,
+            }
+          },
+          interaction: {
+            intersect: false,
+            mode: 'index',
+          },
+          scales: {
+            y: {
+              grid: {
+                drawBorder: false,
+                display: true,
+                drawOnChartArea: true,
+                drawTicks: false,
+                borderDash: [5, 5],
+                color: 'rgba(255, 255, 255, .2)'
+              },
+              ticks: {
+                suggestedMin: 0,
+                suggestedMax: 500,
+                beginAtZero: true,
+                padding: 10,
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+                color: "#fff"
+              },
+            },
+            x: {
+              grid: {
+                drawBorder: false,
+                display: true,
+                drawOnChartArea: true,
+                drawTicks: false,
+                borderDash: [5, 5],
+                color: 'rgba(255, 255, 255, .2)'
+              },
+              ticks: {
+                display: true,
+                color: '#f8f9fa',
+                padding: 10,
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+              }
+            },
+          },
+        },
+      });
+  
+  
+      var ctx2 = document.getElementById("chart-line").getContext("2d");
+      const labels1 = ["2024-12","2025-01","2025-02"];
+          const data1 = [15,12,29];
+  
+  
+      new Chart(ctx2, {
+        type: "line",
+        data: {
+          labels: labels1,
+          datasets: [{
+            label: "عدد الزيارات",
+            tension: 0,
+            borderWidth: 0,
+            pointRadius: 5,
+            pointBackgroundColor: "rgba(255, 255, 255, .8)",
+            pointBorderColor: "transparent",
+            borderColor: "rgba(255, 255, 255, .8)",
+            borderColor: "rgba(255, 255, 255, .8)",
+            borderWidth: 4,
+            backgroundColor: "transparent",
+            fill: true,
+            data: data1,
+            maxBarThickness: 6
+  
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false,
+            }
+          },
+          interaction: {
+            intersect: false,
+            mode: 'index',
+          },
+          scales: {
+            y: {
+              grid: {
+                drawBorder: false,
+                display: true,
+                drawOnChartArea: true,
+                drawTicks: false,
+                borderDash: [5, 5],
+                color: 'rgba(255, 255, 255, .2)'
+              },
+              ticks: {
+                display: true,
+                padding: 10,
+                color: '#f8f9fa',
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+              }
+            },
+            x: {
+              grid: {
+                drawBorder: false,
+                display: false,
+                drawOnChartArea: false,
+                drawTicks: false,
+                borderDash: [5, 5]
+              },
+              ticks: {
+                display: true,
+                color: '#f8f9fa',
+                padding: 10,
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+              }
+            },
+          },
+        },
+      });
+  
+      var ctx3 = document.getElementById("chart-line-tasks").getContext("2d");
+      const labels2 = ["2024-12","2025-01","2025-02"];
+       const data2 = [15,12,29];
+      new Chart(ctx3, {
+        type: "line",
+        data: {
+          labels:  labels2,
+          datasets: [{
+            label: "Mobile apps",
+            tension: 0,
+            borderWidth: 0,
+            pointRadius: 5,
+            pointBackgroundColor: "rgba(255, 255, 255, .8)",
+            pointBorderColor: "transparent",
+            borderColor: "rgba(255, 255, 255, .8)",
+            borderWidth: 4,
+            backgroundColor: "transparent",
+            fill: true,
+            data: data2,
+            maxBarThickness: 6
+  
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false,
+            }
+          },
+          interaction: {
+            intersect: false,
+            mode: 'index',
+          },
+          scales: {
+            y: {
+              grid: {
+                drawBorder: false,
+                display: true,
+                drawOnChartArea: true,
+                drawTicks: false,
+                borderDash: [5, 5],
+                color: 'rgba(255, 255, 255, .2)'
+              },
+              ticks: {
+                display: true,
+                padding: 10,
+                color: '#f8f9fa',
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+              }
+            },
+            x: {
+              grid: {
+                drawBorder: false,
+                display: false,
+                drawOnChartArea: false,
+                drawTicks: false,
+                borderDash: [5, 5]
+              },
+              ticks: {
+                display: true,
+                color: '#f8f9fa',
+                padding: 10,
+                font: {
+                  size: 14,
+                  weight: 300,
+                  family: "Roboto",
+                  style: 'normal',
+                  lineHeight: 2
+                },
+              }
+            },
+          },
+        },
+      });
+    </script>
+    <script>
+      var win = navigator.platform.indexOf('Win') > -1;
+      if (win && document.querySelector('#sidenav-scrollbar')) {
+        var options = {
+          damping: '0.5'
+        }
+        Scrollbar.init(document.querySelector('#sidenav-scrollbar'), options);
+      }
+    </script>
+    <!-- Github buttons -->
+    <script async="" defer="" src="https://buttons.github.io/buttons.js"></script>
+    <!-- Control Center for Material Dashboard: parallax effects, scripts for the example pages etc -->
+    <script src="../../assets/js/material-dashboard.min.js?v=3.0.4"></script>
+  
+   
+  
+  
+  <script>
+      $(document).ready(function() {
+          $('.edit-btn').click(function(e) {
+              e.preventDefault();
+              var languageId = $(this).data('id');
+              var languageName = $(this).data('languagename');
+              var languageEditor = $(this).data('editor');
+  
+              $('#languageID').val(languageId);
+              $('#languageName').val(languageName);
+              $('#languageEdtor').val(languageEditor);
+  
+              $('#editModal').modal('show');
+          });
+  
+          $(".edit-Lesson").click(function() {
+              var lessonId = $(this).data('id');
+              var lessonTitle = $(this).data('lessontitle');
+              var videoLink = $(this).data('videolink');
+              var textContent = $(this).data('textcontent');
+  
+              $("#editLessonModal #Id").val(lessonId);
+              $("#editLessonModal #lessontitle").val(lessonTitle);
+              $("#editLessonModal #VideoLink").val(videoLink);
+              $("#editLessonModal #TextContent").val(textContent);
+          });
+  
+          $('.edit-lesson').click(function(e) {
+              e.preventDefault();
+              var LessonId = $(this).data('id');
+              var LessonTitle = $(this).data('lessontitle');
+              var TextContent = $(this).data('textcontent');
+              var VideoLink = $(this).data('videolink');
+  
+              $('#lessonId').val(LessonId);
+              $('#title').val(LessonTitle);
+              $('#content').val(TextContent);
+              $('#VideoLink').val(VideoLink);
+  
+              $('#editLessonModal').modal('show');
+          });
+  
+          // إخفاء الرسالة بعد 20 ثانية (20000 ميلي ثانية)
+          setTimeout(function() {
+              $('.alert').alert('close');
+          }, 7000);
+  
+          // تغيير نص العنصر المخصص للملف عند اختيار ملف جديد
+          document.addEventListener('DOMContentLoaded', function() {
+              var inputElements = document.querySelectorAll('.custom-file-input');
+              inputElements.forEach(function(inputElement) {
+                  inputElement.addEventListener('change', function(event) {
+                      var fileName = inputElement.files[0].name;
+                      var labelElement = inputElement.nextElementSibling;
+                      labelElement.textContent = fileName;
+                  });
+              });
+          });
+  
+          // سكربت لزر إضافة قسم جديد
+          $('.categories-btn').click(function(e) {
+              e.preventDefault();
+              var languageId = $(this).data('id');
+              $('#inputModal #language_id').val(languageId);
+              $('#inputModal').modal('show');
+          });
+  
+          // سكربت لزر تعديل قسم
+          $('.editCategorie-btn').click(function(e) {
+              e.preventDefault();
+              var categoryId = $(this).data('id');
+              var categoryName = $(this).data('name');
+              var categoryContent = $(this).data('content');
+  
+              $('#editModal #CategoriesID').val(categoryId);
+              $('#editModal #CategoriesName').val(categoryName);
+              $('#editModal #CategoriesContent').val(categoryContent);
+  
+              $('#editModal').modal('show');
+          });
+  
+          $('.ediatMassge-btn').click(function(e) {
+              e.preventDefault();
+              var massgeId = $(this).data('id');
+              var massgeContent = $(this).data('content');
+            
+              $('#aeditModal #MassgeID').val(massgeId);
+              $('#aeditModal #MassgeContent').val(massgeContent);
+              $('#aeditModal').modal('show');
+          });
+  
+          $('.ediatGroup-btn').click(function(e) {
+              e.preventDefault();
+              var groupId = $(this).data('groupid');
+              var groupName = $(this).data('groupname');
+              var groupImage = $(this).data('groupimage');
+              $('#editGroupModal #groupId').val(groupId);
+              $('#editGroupModal #groupName').val(groupName);
+              $('#editGroupModal #groupImage').val(groupImage);
+              $('#editGroupModal').modal('show');
+          });
+          $('.editEmploye-btn').click(function(e) {
+              e.preventDefault();
+              var id_employe = $(this).data('idemploye');
+              var name_employe = $(this).data('nameemploye');
+              var email_employe = $(this).data('emailemploye');
+              var stete = $(this).data('stete');
+              
+              $('#editEmployeModal #id_employe').val(id_employe);
+              $('#editEmployeModal #name_employe').val(name_employe);
+              $('#editEmployeModal #email_employe').val(email_employe);
+              $('#editEmployeModal #stete').val(stete);
+             
+              $('#editEmployeModal').modal('show');
+          });
+      });
+  
+      
+  
+  
+      $('.lesson-sev').click(function(e) {
+          e.preventDefault();
+          var categoriesid = $(this).data('categoriesid');
+          var categoriesname = $(this).data('categoriesname')
+          $('#categoriesid').val(categoriesid);
+          $('#categoriesname').val(categoriesname)
+          $('#inputModal').modal('show');
+      });
+      // دالة لتوسيع أو طي الإجابات عند النقر على السؤال
+      function toggleAnswers(element) {
+      const answersList = element.querySelector('.answer-list');
+      if (answersList.style.display === "none" || answersList.style.display === "") {
+          answersList.style.display = "block";
+      } else {
+          answersList.style.display = "none";
+      }
+  }
+  document.getElementById('addQuestion').addEventListener('click', function() {
+          const questionsContainer = document.getElementById('questions-container');
+          const newQuestionIndex = questionsContainer.children.length + 1; // تزايد العدد
+  
+          const questionBlock = document.createElement('div');
+          questionBlock.classList.add('form-group', 'question-block');
+  
+          questionBlock.innerHTML = `
+          <input type="hidden" name="quiz_id${newQuestionIndex}" value="000">
+          <label for="question${newQuestionIndex}" class="form-label">السؤال ${newQuestionIndex} :</label>
+          <input type="text" class="form-control" id="question00" name="question${newQuestionIndex}">
+          <input type="text" class="form-control mt-2" name="answers${newQuestionIndex}[]" placeholder="الإجابة 1">
+          <input type="text" class="form-control mt-2" name="answers${newQuestionIndex}[]" placeholder="الإجابة 2">
+          <input type="text" class="form-control mt-2" name="answers${newQuestionIndex}[]" placeholder="الإجابة 3">
+          <label for="correctIndex${newQuestionIndex}" class="form-label">رقم الإجابة الصحيحة</label>
+          <input type="number" class="form-control" id="correctIndex${newQuestionIndex}" name="correctIndex${newQuestionIndex}" min="0" max="2" step="1">
+      `;
+  
+          questionsContainer.appendChild(questionBlock);
+      });
+      function editGroup(groupId, groupName, groupImage) {
+              // إعداد نموذج التعديل
+              document.getElementById('editGroupId').value = groupId;
+              document.getElementById('editGroupName').value = groupName;
+              document.getElementById('editGroupImage').src = 'data:image/jpeg;base64,' + groupImage;
+              document.getElementById('editGroupModal').style.display = 'block'; // عرض النموذج
+          }
+  
+          function deleteGroup(groupId) {
+              if (confirm('هل أنت متأكد أنك تريد حذف هذه المجموعة؟')) {
+                  // طلب حذف المجموعة
+                  var xhr = new XMLHttpRequest();
+                  xhr.open('POST', 'data_controller/chat/delete_group.php', true);
+                  xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                  xhr.onreadystatechange = function() {
+                      if (xhr.readyState === 4 && xhr.status === 200) {
+                          alert('تم حذف المجموعة بنجاح.');
+                          location.reload(); // إعادة تحميل الصفحة
+                      }
+                  };
+                  xhr.send('groupId=' + groupId);
+              }
+          }
+  </script>
+  
+  
+  </div></div></div></div></body></html>

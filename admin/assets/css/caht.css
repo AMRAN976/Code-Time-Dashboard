@@ -1,0 +1,127 @@
+
+       .modal {
+        z-index: 1050; /* يمكنك تعديل هذه القيمة إذا لزم الأمر */
+    }
+
+    body {
+        
+        
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f9;
+        margin: 0;
+        padding: 0;
+    }
+
+    .chat-container {
+        max-width: 1200px;
+        margin: 20px auto;
+        background: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        height: 550px;
+    }
+
+    .chat-header {
+        background: #2b3449;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+    }
+
+    .chat-header img {
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        margin-right: 10px;
+        border: 2px solid #ffffff;
+    }
+
+    .chat-header .chat-group-name {
+        flex: 1;
+        font-size: 18px;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+
+    .chat-header .chat-options {
+        cursor: pointer;
+        font-size: 25px;
+    }
+
+    .chat-messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    .message {
+
+        margin-bottom: 20px;
+    }
+
+    .message.other {
+        text-align: left;
+    }
+
+    .message .message-content {
+        display: inline-block;
+        max-width: 70%;
+        padding: 10px;
+        border-radius: 8px;
+        background: #e1ffc7;
+        position: relative;
+    }
+
+    .message.me .message-content {
+        background: #cce5ff;
+    }
+
+    .message .message-time {
+        font-size: 12px;
+        color: #777;
+        margin-top: 5px;
+    }
+
+    .chat-input {
+        display: flex;
+        border-top: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    .chat-input input[type="text"] {
+        flex: 1;
+        padding: 10px;
+        border: none;
+        border-radius: 20px;
+        background: #f4f4f9;
+        margin-right: 10px;
+    }
+
+    .chat-input button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 20px;
+        background: #007bff;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .bbbbbb {
+        background: #ffffff;
+        border: none;
+        padding: 15px;
+        position: relative;
+        display: none;
+        display: none;
+    }
+
+    .container:hover .bbbbbb {
+        display: inline;
+
+    }
+
